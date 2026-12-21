@@ -2036,5 +2036,25 @@
         "title": "November 30th",
         "date": "2026-11-30",
         "content": "SGkgbXkgZGVhci4gSSdtIGdsYWQgdG8gYmUgYmFjayBmcm9tIGJyZWFrLCBJIGhvcGUgeW91IGdvdCB0byByZWxheCBmb3IgYSBsaXR0bGUgYml0LiBUaGUgc2VtZXN0ZXIgd2lsbCBiZSBvdmVyIHNvIHNvb24sIGNhbiB5b3UgYmVsaWV2ZSBpdD8gSSdtIHJlYWR5IGZvciBvdXIgbGFzdCBzZW1lc3Rlci4gQ2hvb3NpbmcgdGhlIG5leHQgbW9ydGFyIGJvYXJkIGNsYXNzIHdpbGwgYmUgdmVyeSBleGNpdGluZywgYW5kIEkgd2FudCB0byBtYWtlIGEgbWlsbGlvbiB0aGluZ3MgaW4gbXkgY2VyYW1pY3MgY2xhc3MsIHNvIGJlIHRoaW5raW5nIGFib3V0IHdoYXQgeW91IHdhbnQhIEkgbG92ZSB5b3UgbG90cyBhbmQgYW0gcHJvdWQgb2YgeW91IGFsd2F5cy48YnI+PGJyPkxvdmUsPGJyPkpvZXk="
+    },
+    {
+        "title": "December 1st",
+        "date": "2026-12-1",
+        "content": "SGFwcHkgZmlyc3QhIEl0J3MgRGVjZW1iZXIgYWxyZWFkeSBidXQgaXQgZG9lc24ndCByZWFsbHkgZmVlbCBsaWtlIGl0LiBUaGUgc2VtZXN0ZXIgaGFzIGdvbmUgYnkgc28gZmFzdC4gSSdtIGxvb2tpbmcgZm9yd2FyZCB0byBhIGZ1biByZXN0IG9mIHRoZSB5ZWFyIHdpdGggeW91LiBJIGhvcGUgaXQgc3RheXMgbmljZSB3ZWF0aGVyIGZvciBhIGxpdHRsZSBiaXQgbG9uZ2VyIHNvIHlvdSdyZSBub3Qgc28gY2hpbGx5ISBJIGxvdmUgeW91IGxvdHMuIE11YWguPGJyPjxicj5Mb3ZlLDxicj5Kb2V5"
+    },
+    {
+        "title": "December 8th",
+        "date": "2026-12-8",
+        "content": "SGkgaG9uZXkuIEkgYW0gYWx3YXlzIHByb3VkIG9mIHlvdSBhbmQgYWxsIHlvdSBhcmUgYWJsZSB0byBhY2NvbXBsaXNoLiBZb3UgaGF2ZSBkb25lIHN1Y2ggYSBnb29kIGpvYiB0aGlzIHNlbWVzdGVyIGluIGFsbCBvZiB5b3VyIGludm9sdmVtZW50cyBhbmQgd2l0aCBhbGwgeW91IGFyZSBpbiBjaGFyZ2Ugb2YuIEkgYW0gYWx3YXlzIGhlcmUgdG8gaGVscCB5b3UgYW5kIEkgbG92ZSB5b3UgbG90cy48YnI+PGJyPlhPWE8sPGJyPkpvZXk="
+    },
+    {
+        "title": "December 15th",
+        "date": "2026-12-15",
+        "content": "SGkgaG9uZXkhIEp1c3QgYSBjb3VwbGUgbW9yZSBmaW5hbHMgdG8gZmluaXNoIHVwIGFuZCB0aGVuIHdlJ3JlIGFsbGxsIGRvbmUhIEknbSBzdXJlIHdlJ2xsIGJlIGEgbGl0dGxlIG5lcnZvdXMgdW50aWwgd2UgaGF2ZSBhbGwgb3VyIGZpbmFscyBkb25lIGJ1dCB0aGVuIGFmdGVyIHdlIGNhbiBqdXN0IHJlbGF4IGFuZCBoYXZlIGEgZnVuIHdlZWtlbmQuIEknbSBsb29raW5nIGZvcndhcmQgdG8gb3VyIGZ1biBTYXR1cmRheSBhbmQgZXZlcnl0aGluZyBlbHNlLiBJIGxvdmUgeW91IGFsd2F5cywgaGF2ZSBhIGdvb2QgZGF5Ljxicj48YnI+TG92ZSw8YnI+Sm9leQ=="
+    },
+    {
+        "title": "December 21st",
+        "date": "2026-12-21",
+        "content": "SGkgbG92ZXkuIFdlJ3JlIGJhY2sgaG9tZSBmb3IgdGhlIGJyZWFrIG5vdyBhbmQgYWxsIGZpbmlzaGVkIHdpdGggb3VyIGZpbmFscy4gSSB3aWxsIG1pc3MgeW91IGFuZCBjYW4ndCB3YWl0IHRvIHNlZSB5b3Ugc29vbi4gUGxlYXNlIHRyeSB0byByZXN0IGZvciB0aGUgbmV4dCBmZXcgZGF5cy4gWW91IGRlc2VydmUgdG8gcmVsYXggYW5kIG5vdCBoYXZlIHRvIHdvcnJ5IGFib3V0IGFueXRoaW5nIGVsc2UgZm9yIGEgd2hpbGUuIFJlYWQgeW91ciBib29rcyBvciBwbGF5IGdhbWVzIG9yIHNsZWVwIGluIGZvciBtZSEgTWF5YmUgd2UgY2FuIHBsYXkgZmFybSB0b2dldGhlciBzb21lIHRpbWUgdG9vLiBJIGxvdmUgeW91IGxvdHMuIFN0YXkgd2FybSBhbmQgY296eSBmb3IgbWUuIE11YWguPGJyPjxicj5Mb3ZlLDxicj5Kb2V5"
     }
 ]
